@@ -30,6 +30,7 @@
   .prose p:last-child{margin-bottom:0}
   .gallery{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin-top:16px}
   .gallery img{width:100%;height:320px;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block}
+  .gallery img.featured{grid-column:1/-1;height:min(70vw,600px);object-position:center 35%}
   ul.tips{padding-left:20px}
   ul.tips li{margin-bottom:8px}
   footer{text-align:center;color:var(--muted);padding:24px;font-size:.9rem;border-top:1px solid var(--line)}
@@ -87,7 +88,7 @@
     <p>Our trip was just before Dia de Los Muertos, so we got to view beautiful decorations and figures along our ride. It was a very festive and memorable experience!</p>
   </div>
   <div class="gallery">
-    <img src="images/reforma-1.jpg" alt="Cyclists on car-free Paseo de la Reforma heading toward the Angel of Independence, with marigold flower beds along the median" loading="lazy">
+    <img class="featured" src="images/reforma-1.jpg" alt="Cyclists on car-free Paseo de la Reforma heading toward the Angel of Independence, with marigold flower beds along the median" loading="lazy">
     <img src="images/reforma-2.jpg" alt="Standing with a bike in front of giant, brightly painted Day of the Dead skulls" loading="lazy">
     <img src="images/reforma-3.jpg" alt="Day of the Dead display of a butterfly-dressed skeleton figure and a bronze animal under a marigold-covered arch" loading="lazy">
     <img src="images/reforma-4.jpg" alt="Colorful papier-mâché alebrije creatures on display along Reforma" loading="lazy">
