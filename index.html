@@ -31,6 +31,13 @@
   .gallery{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin-top:16px}
   .gallery img{width:100%;height:320px;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block}
   .gallery img.featured{grid-column:1/-1;height:min(70vw,600px);object-position:center 35%}
+  .table-wrap{overflow-x:auto;margin-top:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+  table{border-collapse:collapse;width:100%;min-width:640px;font-size:.95rem}
+  th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--accent2)}
+  tr:last-child td{border-bottom:0}
+  td a{color:var(--accent);font-weight:600}
+  video{width:100%;max-height:600px;border-radius:12px;margin-top:16px;background:#000;display:block}
   ul.tips{padding-left:20px}
   ul.tips li{margin-bottom:8px}
   footer{text-align:center;color:var(--muted);padding:24px;font-size:.9rem;border-top:1px solid var(--line)}
@@ -42,7 +49,7 @@
   <p>Subtitle or tagline goes here</p>
 </header>
 <nav>
-  <a href="#teotihuacan">Teotihuacan Day Trip</a><a href="#stay">Where we stayed</a><a href="#reforma">Sunday Biking</a><a href="#section4">Section 4</a><a href="#tips">Tips</a>
+  <a href="#teotihuacan">Teotihuacan Day Trip</a><a href="#stay">Where we stayed</a><a href="#reforma">Sunday Biking</a><a href="#lucha">Lucha Libre</a><a href="#tips">Tips</a>
 </nav>
 <main>
 
@@ -95,13 +102,24 @@
   </div>
 </section>
 
-<section id="section4">
-  <h2>Section 4 heading</h2>
-  <p class="sub">Short description of this section.</p>
-  <div class="grid">
-    <div class="card"><span class="tag">Category</span><h3>Item name</h3><p>Description goes here.</p></div>
-    <div class="card"><span class="tag">Category</span><h3>Item name</h3><p>Description goes here.</p></div>
-    <div class="card"><span class="tag">Category</span><h3>Item name</h3><p>Description goes here.</p></div>
+<section id="lucha">
+  <h2>Must Do: Lucha Libre</h2>
+  <div class="card prose">
+    <p>This experience really exceeded my expectations, you can't miss it. CMLL runs regular lucha libre shows in Mexico City on Tuesdays, Fridays, Saturdays, and Sundays, with Friday nights at Arena México as the flagship card.</p>
+    <p>We attended Saturday night at Arena Coliseo, which felt like an authentic experience without many tourists. The energy from the crowd was very high throughout the event.</p>
+    <p>Skip paying for a group tour, get tickets directly on <a href="https://www.ticketmaster.com.mx" target="_blank" rel="noopener">ticketmaster.mx</a>, we got 2 ring side seats for $56. Note: ticketmaster.mx has ticket prices in Mexican pesos, not USD.</p>
+    <p><strong>Tip:</strong> exiting the venue was crowded but we were able to get an uber and locate our car without any issues.</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Day</th><th>Venue</th><th>Typical Start</th><th>Typical End</th><th>Vibe / Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Tuesday</td><td><a href="https://www.google.com/search?kgmid=%2Fm%2F0274hrx" target="_blank" rel="noopener">Arena México</a></td><td>~7:30 PM</td><td>~10:00–10:30 PM</td><td>Casual midweek card; often features developing talent</td></tr>
+        <tr><td>Friday</td><td><a href="https://www.google.com/search?kgmid=%2Fm%2F0274hrx" target="_blank" rel="noopener">Arena México</a></td><td>~8:30 PM</td><td>~11:00 PM–midnight</td><td>Flagship Viernes Espectacular show; biggest crowd and energy</td></tr>
+        <tr><td>Saturday</td><td><a href="https://www.google.com/search?kgmid=%2Fm%2F0t_fwvt" target="_blank" rel="noopener">Arena Coliseo</a></td><td>~5:00–7:30 PM</td><td>~3 hours after bell</td><td>Smaller, more old-school room near Centro Histórico</td></tr>
+        <tr><td>Sunday</td><td><a href="https://www.google.com/search?kgmid=%2Fm%2F0274hrx" target="_blank" rel="noopener">Arena México</a></td><td>~5:00 PM</td><td>~7:30–8:00 PM</td><td>Domingo Familiar matinee; easier for families or earlier nights</td></tr>
+      </tbody>
+    </table>
   </div>
 </section>
 
